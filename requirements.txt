@@ -1,0 +1,14 @@
+# Мінімальні версії відповідають таблиці 1.2 кваліфікаційної роботи.
+# Код перевірено з numpy 2.5, scikit-learn 1.9, scipy 1.18, Pillow 13,
+# matplotlib 3.11, scikit-image 0.26, pytest 9 (Python 3.13);
+# streamlit-частину (app.py) перевірено лише без реального Streamlit.
+# Для точного відтворення середовища після встановлення виконайте
+# `pip freeze > requirements.lock.txt` і додайте файл до репозиторію.
+numpy>=1.26
+scikit-learn>=1.4
+scipy>=1.12
+Pillow>=10.0
+streamlit>=1.30
+matplotlib>=3.8
+scikit-image>=0.22
+pytest>=8.0
